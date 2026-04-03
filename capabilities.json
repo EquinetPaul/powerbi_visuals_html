@@ -1,0 +1,30 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "HTML",
+            "name": "htmlContent",
+            "kind": "GroupingOrMeasure"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "table": {
+                "rows": {
+                    "select": [
+                        {
+                            "for": {
+                                "in": "htmlContent"
+                            }
+                        }
+                    ],
+                    "dataReductionAlgorithm": {
+                        "window": {
+                            "count": 500
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "privileges": []
+}
